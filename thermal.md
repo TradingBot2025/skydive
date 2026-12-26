@@ -10,3 +10,7 @@ This page tracks the thermal monitoring and heat management system for the Skydi
 ## Current Progress
 - Sensor mapping initialized.
 - Data streaming from Mac to PC established.
+- Implementation of thermal threshold triggers:
+    - Normal operation: < 60°C
+    - Warning: 60°C - 80°C (Throttle processing)
+    - Critical: > 80°C (Emergency shutdown and parachute deployment)
