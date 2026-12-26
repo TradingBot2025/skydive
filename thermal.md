@@ -14,3 +14,6 @@ This page tracks the thermal monitoring and heat management system for the Skydi
     - Normal operation: < 60°C
     - Warning: 60°C - 80°C (Throttle processing)
     - Critical: > 80°C (Emergency shutdown and parachute deployment)
+- Next Steps:
+    - Implement Mac-to-PC latency compensation for real-time sensor data.
+    - Test thermal runaway scenarios in simulation.
